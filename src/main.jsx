@@ -38,7 +38,7 @@ function App(){
      update();
    }
    let goal=0;
-   const glide=gsap.quickTo(playhead,'fraction',{duration:.32,ease:'power2.out',onUpdate:()=>{atEnd=goal===1 && playhead.fraction>=.99999;sample()}});
+   const glide=gsap.quickTo(playhead,'fraction',{duration:.55,ease:'power3.out',onUpdate:()=>{atEnd=goal===1 && playhead.fraction>=.99999;sample()}});
    function sync(self){
      goal=Math.min(1,self.progress/.80);
      if(goal<1){atEnd=false;reveal(false)}
